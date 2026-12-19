@@ -1,6 +1,6 @@
 cabal-version: 1.12
 
--- This file has been generated from package.yaml by hpack version 0.35.2.
+-- This file has been generated from package.yaml by hpack version 0.39.6.
 --
 -- see: https://github.com/sol/hpack
 
@@ -79,7 +79,7 @@ library
     , http-types <1
     , mtl <3
     , raw-strings-qq <2
-    , req <4
+    , req <5
     , safe-exceptions <1
     , scientific <1
     , text <3

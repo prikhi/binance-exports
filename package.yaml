@@ -92,7 +92,7 @@ library:
         - http-types < 1
         - mtl < 3
         - raw-strings-qq < 2
-        - req < 4
+        - req < 5
         - safe-exceptions < 1
         - scientific < 1
         - text < 3
